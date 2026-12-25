@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lv-pvn-validation-claim-audit"
+version = "0.1.0"
+description = "Audit Latvian PVN documentation against Python source evidence"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+lv-pvn-validation-claim-audit = "lv_pvn_validation_claim_audit.audit:main"
+
+[project.urls]
+Homepage = "https://github.com/hahahahahahahahah6/lv-pvn-validation-claim-audit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
